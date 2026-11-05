@@ -1,15 +1,6 @@
 import React from 'react';
 import { Calendar, MapPin } from 'lucide-react';
-
-const SectionHeading = ({ label, title }) => (
-  <div className="text-center mb-16">
-    <span className="inline-block text-xs font-bold tracking-[0.2em] uppercase text-violet-400 mb-3 px-3 py-1 rounded-full border border-violet-500/20 bg-violet-500/5">
-      {label}
-    </span>
-    <h2 className="text-4xl md:text-5xl font-black text-white mt-2">{title}</h2>
-    <div className="mt-4 mx-auto w-16 h-1 rounded-full" style={{ background: 'linear-gradient(90deg,#7c3aed,#06b6d4)' }} />
-  </div>
-);
+import SectionHeading from '@/components/ui/SectionHeading';
 
 const Experience = () => {
   const experiences = [

@@ -12,6 +12,7 @@ const Footer = () => {
     { label: 'Skills',     id: 'skills' },
     { label: 'Experience', id: 'experience' },
     { label: 'Projects',   id: 'projects' },
+    { label: 'Apps',       id: 'apps' },
     { label: 'Contact',    id: 'contact' },
   ];
 
@@ -89,7 +90,7 @@ const Footer = () => {
             © {year} Abdul Hadi. All rights reserved.
           </p>
           <p className="text-slate-600 text-xs">
-            Built with Next.js · Node Mailer · Tailwind CSS
+            Built with Next.js · React · Tailwind CSS
           </p>
           <button
             onClick={scrollTop}

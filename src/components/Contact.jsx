@@ -3,17 +3,7 @@
 import React, { useState } from "react";
 import { Mail, Github, Linkedin, Phone, MapPin, Send, CheckCircle } from "lucide-react";
 import { toast } from "sonner";
-
-const SectionHeading = ({ label, title, subtitle }) => (
-  <div className="text-center mb-16">
-    <span className="inline-block text-xs font-bold tracking-[0.2em] uppercase text-violet-400 mb-3 px-3 py-1 rounded-full border border-violet-500/20 bg-violet-500/5">
-      {label}
-    </span>
-    <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white mt-2">{title}</h2>
-    <div className="mt-4 mx-auto w-16 h-1 rounded-full" style={{ background: 'linear-gradient(90deg,#7c3aed,#06b6d4)' }} />
-    {subtitle && <p className="mt-5 text-slate-400 max-w-xl mx-auto text-sm">{subtitle}</p>}
-  </div>
-);
+import SectionHeading from '@/components/ui/SectionHeading';
 
 const Contact = () => {
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
@@ -24,6 +14,7 @@ const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (e.currentTarget.elements.botcheck?.checked) return; // honeypot: bots tick this hidden box
     setIsSending(true);
     try {
       const res = await fetch("https://api.web3forms.com/submit", {
@@ -143,6 +134,7 @@ const Contact = () => {
           <div className="pro-card p-7">
             <h3 className="text-white font-bold mb-6">Send a message</h3>
             <form onSubmit={handleSubmit} className="space-y-4">
+              <input type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
               <div>
                 <label htmlFor="name" className="block text-xs font-semibold text-slate-400 mb-2 uppercase tracking-wider">Your Name</label>
                 <input

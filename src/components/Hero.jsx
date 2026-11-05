@@ -116,13 +116,14 @@ const Hero = () => {
               <div className="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity" />
             </button>
 
-            <button
-              onClick={() => window.open('/Abdul Hadi CV.pdf', '_blank')}
+            <a
+              href="/Abdul-Hadi-CV.pdf"
+              download
               className="group w-full sm:w-auto px-8 py-3.5 rounded-xl font-semibold text-sm text-violet-300 border border-violet-500/40 bg-violet-500/5 hover:bg-violet-500/15 hover:border-violet-400/60 hover:text-white transition-all duration-300 flex items-center justify-center gap-2 hover:scale-105"
             >
               <Download size={16} />
               Download CV
-            </button>
+            </a>
 
             <button
               onClick={() => scrollToSection('contact')}

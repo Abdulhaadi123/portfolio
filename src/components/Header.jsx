@@ -17,7 +17,7 @@ const Header = () => {
     setIsMobileMenuOpen(false);
   };
 
-  const navLinks = ['about', 'skills', 'experience', 'projects', 'contact'];
+  const navLinks = ['about', 'skills', 'experience', 'projects', 'apps', 'contact'];
 
   return (
     <header className={`fixed top-0 w-full z-50 transition-all duration-500 ${
@@ -75,6 +75,8 @@ const Header = () => {
           {/* Mobile toggle */}
           <button
             className="md:hidden text-white p-2 rounded-lg border border-white/10 bg-white/5"
+            aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={isMobileMenuOpen}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}

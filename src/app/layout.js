@@ -15,7 +15,12 @@ const firaCode = Fira_Code({
   display: "swap",
 });
 
+export const viewport = {
+  themeColor: "#050811",
+};
+
 export const metadata = {
+  metadataBase: new URL("https://portfolio-react-two.vercel.app"),
   title: "Abdul Hadi | Portfolio",
   keywords: [
     "Abdul Hadi",
@@ -37,16 +42,14 @@ export const metadata = {
       "MERN Stack Developer & AI Engineer specializing in React, Next.js, Node.js, MongoDB, and Generative AI systems including RAG pipelines, AI Agents, and Speech AI integrations.",
     url: "https://portfolio-react-two.vercel.app/",
     siteName: "Abdul Hadi Portfolio",
-    images: [
-      {
-        url: "https://portfolio-react-two.vercel.app/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Abdul Hadi Portfolio",
-      },
-    ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Abdul Hadi | Portfolio",
+    description:
+      "MERN Stack Developer & AI Engineer building scalable web apps, mobile apps and production-level Generative AI systems.",
   },
   description: "Abdul Hadi — MERN Stack Developer & AI Engineer building scalable web apps and production-level Generative AI systems.",
 };
